@@ -1,0 +1,30 @@
+<button id="mm-chat-fab" title="Chat climbers" style="background:{{ sent_color }};">
+  <span>💬</span>
+  <span id="mm-chat-unread"></span>
+</button>
+
+<div id="mm-chat-panel">
+  <header style="background:{{ sent_color }};">
+    <div class="mm-chat-header-left">
+      <span class="mm-chat-header-icon">💬</span>
+      <div>
+        <div class="mm-chat-title">Chat Val Masino</div>
+        <div class="mm-chat-subtitle">
+          <span class="mm-chat-dot"></span>
+          <span id="mm-chat-online">0</span> climbers online <span class="mm-chat-mock">(mock)</span>
+        </div>
+      </div>
+    </div>
+    <button id="mm-chat-close">&times;</button>
+  </header>
+  <div id="mm-chat-messages"></div>
+  <form id="mm-chat-form">
+    <select id="mm-chat-location">
+      <option value="">📍 Posizione (facoltativa)</option>
+    </select>
+    <div class="mm-chat-input-row">
+      <input id="mm-chat-input" type="text" placeholder="Scrivi un messaggio..." maxlength="200">
+      <button type="submit" style="background:{{ sent_color }};">Invia</button>
+    </div>
+  </form>
+</div>
